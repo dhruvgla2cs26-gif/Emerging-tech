@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cricket Zone | Home</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7f4;
+    color: #222;
+}
+
+/* Navbar */
+header {
+    background: #063d2b;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* Hero */
+.hero {
+    min-height: 430px;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #ffd700;
+    color: #063d2b;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    padding: 45px 7%;
+}
+
+.section-title {
+    text-align: center;
+    color: #063d2b;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* Score cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 23px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.09);
+}
+
+.card h3 {
+    color: #063d2b;
+    margin-bottom: 15px;
+}
+
+.score {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.live {
+    color: red;
+    font-weight: bold;
+}
+
+/* Teams */
+.team {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.team-icon {
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+/* News */
+.news img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 7px;
+    margin-bottom: 12px;
+}
+
+.news p {
+    line-height: 1.5;
+    color: #555;
+}
+
+/* Footer */
+footer {
+    background: #063d2b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+    <div class="logo">🏏 CRICKET ZONE</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#scores">Live Scores</a>
+        <a href="#matches">Matches</a>
+        <a href="#teams">Teams</a>
+        <a href="#news">News</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<div class="hero" id="home">
+    <h1>WELCOME TO CRICKET ZONE</h1>
+    <p>Your Ultimate Destination for Cricket Updates</p>
+    <a href="#scores" class="btn">Explore Scores</a>
+</div>
+
+<!-- Live Scores -->
+<section id="scores">
+    <h2 class="section-title">🔴 Live Cricket Scores</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>India 🇮🇳 vs Australia 🇦🇺</h3>
+            <p class="live">● SAMPLE SCORE</p>
+            <div class="score">IND: 245/6</div>
+            <div class="score">AUS: 180/4</div>
+            <p>India batting - Example match</p>
+        </div>
+
+        <div class="card">
+            <h3>England 🏴 vs Pakistan 🇵🇰</h3>
+            <p class="live">● SAMPLE SCORE</p>
+            <div class="score">ENG: 190/5</div>
+            <div class="score">PAK: 120/3</div>
+            <p>England batting - Example match</p>
+        </div>
+
+    </div>
+    <p style="text-align:center;margin-top:15px;color:#777;">
+        Note: These are demonstration scores, not live match data.
+    </p>
+</section>
+
+<!-- Upcoming Matches -->
+<section id="matches">
+    <h2 class="section-title">📅 Upcoming Matches</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🇮🇳 India vs 🇦🇺 Australia</h3>
+            <p>Date: To be announced</p>
+            <p>Format: ODI</p>
+            <p>Venue: To be announced</p>
+        </div>
+
+        <div class="card">
+            <h3>🏴 England vs 🇵🇰 Pakistan</h3>
+            <p>Date: To be announced</p>
+            <p>Format: T20</p>
+            <p>Venue: To be announced</p>
+        </div>
+
+        <div class="card">
+            <h3>🇿🇦 South Africa vs 🇳🇿 New Zealand</h3>
+            <p>Date: To be announced</p>
+            <p>Format: Test</p>
+            <p>Venue: To be announced</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Teams -->
+<section id="teams">
+    <h2 class="section-title">🏆 Popular Cricket Teams</h2>
+
+    <div class="cards">
+
+        <div class="card team">
+            <div class="team-icon">🇮🇳</div>
+            India
+        </div>
+
+        <div class="card team">
+            <div class="team-icon">🇦🇺</div>
+            Australia
+        </div>
+
+        <div class="card team">
+            <div class="team-icon">🇵🇰</div>
+            Pakistan
+        </div>
+
+        <div class="card team">
+            <div class="team-icon">🏴</div>
+            England
+        </div>
+
+        <div class="card team">
+            <div class="team-icon">🇿🇦</div>
+            South Africa
+        </div>
+
+        <div class="card team">
+            <div class="team-icon">🇳🇿</div>
+            New Zealand
+        </div>
+
+    </div>
+</section>
+
+<!-- News -->
+<section id="news">
+    <h2 class="section-title">📰 Latest Cricket News</h2>
+
+    <div class="cards">
+
+        <div class="card news">
+            <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=600" alt="Cricket stadium">
+            <h3>Cricket World Updates</h3>
+            <p>Stay updated with international cricket,
+            tournaments and exciting cricket moments.</p>
+        </div>
+
+        <div class="card news">
+            <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=600" alt="Cricket match">
+            <h3>Match Highlights</h3>
+            <p>Follow exciting performances, big sixes,
+            wickets and memorable cricket moments.</p>
+        </div>
+
+        <div class="card news">
+            <img src="https://images.unsplash.com/photo-1593766827228-8737b1cd147e?w=600" alt="Cricket player">
+            <h3>Player Updates</h3>
+            <p>Discover player performances, records
+            and achievements from around the world.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <h2>🏏 CRICKET ZONE</h2>
+    <p>Your Ultimate Cricket Destination</p>
+    <p>Home | Scores | Matches | Teams | News</p>
+    <p>© 2026 Cricket Zone. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
